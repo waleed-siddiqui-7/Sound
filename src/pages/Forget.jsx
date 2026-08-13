@@ -13,7 +13,7 @@ function Forget() {
         setOpen(false)
     }
     return (
-        <div>
+        <div className={` ${open ? 'bg-[#000000C9]' : 'bg-transparent' }` }>
             <Nav />
 
             <h1 className='text-center mt-10 text-3xl font-bold'>Forget Password?</h1>

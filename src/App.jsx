@@ -11,6 +11,11 @@ import Price from './pages/Price'
 import Sound from './pages/Sound'
 import Help from './pages/Help'
 import Submitrequest from './pages/Submitrequest'
+import Settings from './pages/Settings'
+import Billing from './pages/Billing'
+import Plan from './pages/Plan'
+import Noification from './pages/Noification'
+
 
 function App() {
 
@@ -29,6 +34,10 @@ function App() {
           <Route path='/sound' element={<Sound />} />
           <Route path='/help' element={<Help />} />
           <Route path='/Submit' element={<Submitrequest />} />
+          <Route path='/settings' element={<Settings />} />
+          <Route path='/billings' element={<Billing />} />
+          <Route path='/plans' element={< Plan />} />
+          <Route path='/notifications' element={< Noification />} />
         </Routes>
       </BrowserRouter>
     </>
